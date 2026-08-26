@@ -4,7 +4,7 @@
 // ============================================================
 
 // Substitua este endereço pelo link real do checkout da Hotmart.
-const PURCHASE_URL = "https://pay.hotmart.com/SEU-LINK-AQUI";
+const PURCHASE_URL = "https://pay.hotmart.com/U107339259Q";
 
 const base = {
   "brand.tagline": "Núcleo de Educação Computacional",
